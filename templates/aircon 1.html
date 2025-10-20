@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>L-AIRCON | Product</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: rgb(253, 248, 248);
+      line-height: 1.6;
+      background-color: rgba(104, 140, 187, 0.822);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 50px;
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .image-logo {
+      width: 50px;
+      border-radius: 50px;
+    }
+
+    .menu {
+      font-size: 18px;
+      font-weight: bold;
+      display: flex;
+      gap: 15px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: rgb(245, 244, 244);
+      font-size: 22px;
+    }
+
+    .menu a:hover {
+      color: #5fa0ff;
+    }
+
+    .logo p {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 0;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 40px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-section {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .image-section img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    .product-info {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    .shop-name {
+      font-size: 1.5rem;
+      color: #fffafa;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 10px 0;
+      color: white;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      margin: 10px 0;
+      color: #fdfdfd;
+    }
+
+    .shipping-note {
+      font-size: 1.1rem;
+      color: #e4e1e1;
+    }
+
+    .rating {
+      margin: 10px 0;
+      color: #00ff73;
+    }
+
+    .rating span {
+      color: black;
+      margin-left: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      color: white;
+      font-weight: bold;
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+    }
+
+    .quantity button {
+      padding: 5px 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .quantity input {
+      width: 40px;
+      text-align: center;
+      margin: 0 5px;
+    }
+
+    .add-to-cart, .buy-now {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: transform 0.3s ease;
+    }
+
+    .add-to-cart {
+      background-color: white;
+      color: black;
+    }
+
+    .add-to-cart:hover {
+      transform: scale(1.05);
+    }
+
+    .buy-now {
+      background-color: black;
+      color: white;
+      text-decoration: none;
+    }
+
+    .buy-now:hover {
+      transform: scale(1.05);
+    }
+
+    .buy-now a {
+      color: white;
+      text-decoration: none;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <img class="image-logo" src="{{ url_for('static', filename='L-AIRCON LOGO.jpg') }}" alt="logo">
+      <p>L-AIRCON</p>
+    </div>
+    <div class="menu">
+      <a href="{{ url_for('home') }}">Home</a>
+      <a href="{{ url_for('product') }}">Product</a>
+      <a href="{{ url_for('about') }}">About</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="image-section">
+      <img src="{{ url_for('static', filename='aircon 1.webp') }}" alt="HP Split Type">
+    </div>
+
+    <div class="product-info">
+      <p class="shop-name">L-AIRCON</p>
+      <h1>HP Split Type</h1>  
+      <p class="price">₱17,495.00</p>
+      <p class="shipping-note">Shipping calculated at checkout.</p>
+
+      <div class="rating">⭐⭐⭐⭐<span>1k reviews</span></div>
+
+      <label for="quantity">Quantity</label>
+      <div class="quantity">
+        <button>-</button>
+        <input type="text" value="1">
+        <button>+</button>
+      </div>
+
+      <button class="add-to-cart">Add to cart</button>
+      <button class="buy-now"><a href="{{ url_for('home') }}">Buy it now</a></button>
+    </div>
+  </div>
+</body>
+</html>

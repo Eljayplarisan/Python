@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<head>
+  <style>
+    body{
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: rgb(253, 248, 248);
+        line-height: 1.6;
+        background-color: rgba(5, 5, 5, 0.658);
+        }
+       .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 50px;
+        padding: 0px 5px 10px 0px;
+       }
+       .navbar .logo{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+       }
+       .image-logo{
+        width: 50px;
+        border-radius: 50px;
+       }
+       .menu{
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        gap: 15px;
+       }
+       .menu :hover{
+        color: blue;
+       }
+       .navbar a{
+        text-decoration: none;
+        color: rgb(245, 244, 244);
+        font-size: 50;
+       }
+       .logo p{
+        font-size: 20px;
+        font-weight: bold;
+        margin: 0;
+       }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 20px;
+      }
+      .image-section {
+        flex: 1;
+        min-width: 300px;
+        text-align: center;
+      }
+      .image-section img {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 50px;
+      }
+      .product-info {
+        flex: 1;
+        min-width: 300px;
+        padding: 20px;
+      }
+      .shop-name {
+        font-size: 1.5rem;
+        color: #fffafa;
+      }
+      h1 {
+        font-size: 1.8rem;
+        margin: 10px 0;
+      }
+      .price {
+        font-size: 1.2rem;
+        margin: 10px 0;
+      }
+      .old-price {
+        text-decoration: line-through;
+        color: rgb(235, 235, 235);
+        margin-right: 10px;
+      }
+      .new-price {
+        font-weight: bold;
+      }
+      .sale-tag {
+        background-color: black;
+        color: white;
+        padding: 2px 6px;
+        font-size: 0.8rem;
+        margin-left: 10px;
+        border-radius: 3px;
+      }
+      .shipping-note {
+        font-size: 1.5rem;
+        color: #e4e1e1;
+      }
+      .rating {
+        margin: 10px 0;
+        color: #008000;
+      }
+      .rating span {
+        color: black;
+        margin-left: 10px;
+      }
+      label {
+        display: block;
+        margin-top: 15px;
+      }
+      .quantity {
+        display: flex;
+        align-items: center;
+        margin: 10px 0;
+      }
+      .quantity button {
+        padding: 5px 10px;
+        font-size: 1rem;
+      }
+      .quantity input {
+        width: 40px;
+        text-align: center;
+        margin: 0 5px;
+      }
+      .add-to-cart, .buy-now {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        font-size: 1rem;
+        border: none;
+        cursor: pointer;
+      }
+      .add-to-cart {
+        background-color: white;
+        border: 1px solid black;
+        transition: transform 0.3s;
+      }
+      .add-to-cart:hover{
+        transform: scale(1.05);
+      }
+      .buy-now {
+        background-color: black;
+        color: white;
+        transition: transform 0.3s;
+      }
+      .buy-now:hover{
+        transform: scale(1.05);
+      }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+            <img class="image-logo" src="logoo.png" alt="logo">
+            <p>L-Hardware & Appliances</p>
+        </div>
+        <div class="menu">
+            <a href="HOME.html">Home</a>
+            <a href="PRODUCT.html">Product</a>
+            <a href="ABOUT US.html">About</a>
+        </div>
+    </div>
+
+    <div class="container">
+      <div class="image-section">
+        <img src="lj.4.jpg" alt="Aircon">
+      </div>
+      <div class="product-info">
+        <p class="shop-name">L-Hardware & Appliaces</p>
+        <h1>Aircon</h1>  
+        <p class="price">
+          <span class="price">₱8,499.00PHP</span>
+        </p>
+        <p class="shipping-note">Shipping calculated at checkout.</p>
+        <div class="rating">⭐⭐⭐⭐<span>1k review</span></div>
+        <label for="quantity">Quantity</label>
+        <div class="quantity">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+        <button class="add-to-cart">Add to cart</button>
+        <button class="buy-now">Buy it now</button>
+      </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>   
+    body {
+        background-color: black;
+        background-image: url('background 1.jpg');
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover;
+        height: 100vh;
+        width: 100vw;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center; 
+        align-items: center;
+        justify-content: flex-end;
+        margin: 0;
+    }
+    
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 50vh;
+    }
+
+    .content {
+        width: 60%; 
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .section {
+        margin: 20px 0;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    nav a {
+        margin: 0 15px;
+        color: white;
+        text-decoration: none;
+        font-size: 30px;
+    }
+
+    .content {
+        margin: 4.5cap;
+    }
+
+    .content h2 {
+        font-size: 3cap;
+    }
+
+    .content p {
+        font-size: 2cap;
+        width: 50%;
+        margin: 15 auto;
+    }
+
+    footer {
+        margin-top: 5cap;
+        font-size: 16px;
+        color: #ccc;
+    }
+    </style>
+</head>   
+
+<body>
+    <h1>L-AIRCON</h1>
+    <nav> 
+        <a href="{{ url_for('home') }}">HOME</a>
+        <a href="{{ url_for('about') }}">ABOUT US</a>
+        <a href="{{ url_for('product') }}">PRODUCT</a>
+        <a href="{{ url_for('login') }}">LOGIN</a>
+    </nav>
+
+    <div class="content">
+        <h2>L-AIRCON</h2>
+        <p>L-AIRCON is the better solution to find your best aircon for your house. Because you can look online for aircons in L-AIRCON, you can save your time.</p>
+    </div>
+
+    <footer>Thank you for trusting L-AIRCON</footer>
+</body>
+</html>

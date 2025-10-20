@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>L-AIRCON</title>
+  <style>
+    body {
+      color: white;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: rgba(38, 57, 82, 0.822);
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: rgba(104, 140, 187, 0.822);
+      padding: 50px;
+      border-radius: 25px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+      margin-top: 45px;
+    }
+    h2 {
+      text-align: center;
+      color: white;
+    }
+    .section {
+      margin-bottom: 20px;
+    }
+    .label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      display: block;
+      margin-left: 180px;
+    }
+    .item, .item-total {
+      display: flex;
+      justify-content: space-between;
+      margin: 5px 0;
+    }
+    .item-total {
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+    .product-img {
+      width: 20%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .cod-label {
+      background-color: #c5f7c5;
+      color: #005500;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      display: inline-block;
+      margin-right: 5px;
+    }
+    .pay-icons img {
+      height: 24px;
+      margin-right: 5px;
+      width: 35px;
+      margin-bottom: 71px;
+    }
+    .place-order {
+      background-color:orange;
+      color: white;
+      padding: 12px;
+      text-align: center;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      width: 100%;
+      cursor: pointer;
+    }
+    .terms {
+      font-size: 0.8em;
+      color: white;
+      margin-top: 15px;
+      text-align: center;
+    }
+    .product-imgmall {
+      width: 50px;
+    }
+     .header {
+        display: flex;
+        background-color: white;
+        border-radius: 15px;
+        justify-content: space-between;
+        padding: 15px;
+        align-items: center;
+ 
+    }
+    a {
+        font-family: sans-serif;
+        font-size: 25px;
+        padding: 20px ;
+        text-decoration: none;
+        text-align: center;
+        color: hsl(0, 0%, 4%);
+        margin-bottom: 30px;
+     
+      }
+      a:hover{
+        color: rgb(195, 195, 28);
+      }  
+       img {
+        width: 12%;
+        border-radius: 50px;
+       } 
+       .label12 {
+        margin right: 10px;
+       }
+       .product-img a{
+        margin-bottom: 160px;
+
+       }
+  </style>
+</head>
+<body>
+
+  <nav class="header">
+    <img src="L-AIRCON LOGO.jpg" alt="logo" />
+    <div>
+      <a href="HOME.html">HOME</a>
+        <a href="ABOUT US.html">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ABOUT US</a>
+        <a href="PRODUCT.html">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRODUCT </a>
+      
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>Order Summary</h2>
+    <table border="1" height="10%"   width="100%" bgcolor="black"></table><br>
+    <!-- Address -->
+    <div class="section">
+      <div class="label">Shipping to:</div>
+      <p><strong>Louie Jay Plarisan</strong><br>
+      City Of Naga Cebu,<br>
+      Calanggaman Purok 1 Lutac City Of Naga <br>
+      Calanggaman Purok 1 Lutac City Of Naga Cebu<br>
+      (+63) 94******80</p>
+    </div>
+    <table border="1" height="10%"   width="100%" bgcolor="black"></table>
+    <br>
+     <!-- mall -->
+    <div class="section">
+      <img src="L-AIRCON LOGO.jpg" alt="L-AIRCON" class="product-imgmall">
+       <strong>&nbsp;L-AIRCON</strong>
+
+    <!-- Product -->
+    <div class="section">
+      <img src="aircon 1.webp" alt="aircon" class="product-img">
+      <div class="label">HISENSE 1HP TO 2HP SPLIT TYPE INVERTER AIRCON</div>
+    </div>
+    <p style="margin-left: 180px ;">Quantity: 1x</p>
+    <table border="1" height="10%"   width="100%" bgcolor="black"></table>
+    <!-- Shipping -->
+    <div class="section">
+      <div class="label12">Delivery:</div>
+      <p>Standard Shipping — <strong>₱350.00</strong><br>
+      Estimated: May 12–14</p>
+    </div>
+    <table border="1" height="10%"   width="100%" bgcolor="black"></table>
+
+    <!-- Cost Summary -->
+    <div class="section">
+      <div class="label">Order Summary</div>
+      <div class="item"><span>Subtotal</span><span>₱18,708.00</span></div>
+      <div class="item"><span>Shipping</span><span>₱350.00</span></div>
+      <div class="item-total"><span>Total</span><span>₱18,708.00</span></div>
+    </div>
+    <table border="1" height="10%"   width="100%" bgcolor="black"></table>
+    <!-- Payment -->
+    <div class="section">
+      <div class="label">Payment Method</div>
+      <p><span class="cod-label">COD</span> Cash on Delivery</p>
+      <p><strong>Add Credit/Debit Card</strong></p>
+      <div class="pay-icons">
+        <img src="https://img.icons8.com/color/48/mastercard-logo.png" alt="MasterCard">
+        <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+        <img src="https://img.icons8.com/color/48/amex.png" alt="Amex">
+        <img src="https://img.icons8.com/color/48/jcb.png" alt="JCB">
+      </div>
+    </div>
+
+    <!-- Terms -->
+    <div class="terms">
+      By placing an order, you agree to the <strong>Watch Out Shop Terms of Use</strong> and have read the <strong>Privacy Policy</strong>.
+    </div>
+
+    <!-- Order Button -->
+    <div class="section">
+      <button class="place-order">Place Order — 18,708.00</button>
+    </div>
+  </div>
+  
+</body>
+</html>
