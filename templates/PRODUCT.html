@@ -1,159 +1,104 @@
 <!DOCTYPE html>
-
-<html>
-<title>L-AIRCON</title>
-
-</html>
-
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <title>L-AIRCON | Product</title>
   <style>
     body {
-
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
       background-color: black;
-      background-image: url('background 1.jpg');
+      background-image: url("{{ url_for('static', filename='background_1.jpg') }}");
       background-repeat: no-repeat;
       background-position: center center;
       background-size: cover;
-      height: 120vh;
+      height: 100vh;
       width: 100vw;
+      overflow-x: hidden;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
       color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      align-items: center;
-      justify-content: flex-end;
-      margin: 0;
-    }
-     img {
-      border-radius: 5px;
-     }
-     .container {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        height: 50vh;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 24px;
+      font-weight: bold;
     }
 
-    .content {
-        width: 60%; 
-        padding: 20px;
-        border-radius: 10px;
-    }
-
-    .section {
-        margin: 20px 0;
+    nav a:hover {
+      color: #5fa0ff;
     }
 
     h1 {
-        font-size: 36px;
-        margin-bottom: 20px;
-    }
-    nav a{
-        color:white;
-            text-decoration: none;
-            margin: 10 2cap;
-            
+      font-size: 40px;
+      margin-top: 20px;
     }
 
-    h2 {
-        font-size: 28px;
-        margin-right: 400px;
+    h3 {
+      margin-top: 50px;
+      font-size: 28px;
+      text-decoration: underline;
     }
 
-    p {
-        font-size: 18px;
-        line-height: 1.5;
+    img {
+      border-radius: 8px;
+      margin: 10px;
+      transition: transform 0.2s ease;
     }
-        nav a {
-            margin: 0 15px;
-            color: white;
-            text-decoration: none;
-            font-size: 28px;
-        }
-        .content {
-            margin: 4.5cap ;
-           
-        }
-        .content h2 {
-            font-size: 3cap;
-        }
-        .content p {
-            font-size: 2cap;
-            width: 50%;
-            margin: 15 auto;
-        }
+
+    img:hover {
+      transform: scale(1.08);
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 18px;
+      color: #ccc;
+      padding-bottom: 30px;
+    }
   </style>
 </head>
 
 <body>
   <h1>L-AIRCON</h1>
+
   <nav>
-    <a href="HOME.html">HOME</a>
-        <a href="ABOUT US.html">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ABOUT US</a>
-        <a href="PRODUCT.html">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRODUCT </a>
+    <a href="{{ url_for('homepage') }}">HOME</a>
+    <a href="{{ url_for('about_page') }}">ABOUT US</a>
+    <a href="{{ url_for('product_page') }}">PRODUCT</a>
+    <a href="{{ url_for('login_page') }}">LOGIN</a>
   </nav>
-<br> 
-<H3>SPLIT TYPE</H3>
-<a href="aircon 1.html">
-  <img src="aircon 1.webp" width="200"/>
-</a>
-<a href="aircon2.html">
-  <img src="aircon2" width="200" />
-</a>
-<a href="aircon 3.html">
-  <img src="aircon 3.webp" width="200" />
-</a>
-<a href="aircon 4.html">
-  <img src="aircon 4.webp" width="200" height="178"/>
-</a>
-<a href="aircon 5.html">
-  <img src="aircon 5.webp" width="200" height="178"/>
-</a>
-<a href="aircon 6.html">
-  <img src="aircon 6.webp" width="200" height="178" />
-</a>
-<br>
-<h3>STAND TYPE</h3>
-<a href="stand aircon 1.html">
-  <img src="stand aircon 1.webp" width="200" height="178" />
-</a>
-<a href="stand aircon 2.html">
-  <img src="stand aircon 2.webp" width="200" height="178" />
-</a>
-<a href="stand aircon 3.html">
-  <img src="stand aircon 3.webp" width="200" height="178" />
-</a>
-<a href="stand aircon 4.html">
-  <img src="stand airocn 4.webp" width="200" height="178" />
-</a>
-<a href="stand aircon 4.html">
-  <img src="stand airocn 5.webp" width="200" height="178" />
-</a>
-<a href="stand aircon 5.html">
-  <img src="stand aircon 6.webp" width="200" height="178" />
-</a>
-<br>
-<h3>WINDOW TYPE</h3>
-<a href="window aircon 1.html">
-  <img src="window aircon 1.webp" width="200" height="178" />
-</a>
-<a href="window aircon  2.html">
-  <img src="window aircon  2.webp" width="200" height="178" />
-</a>
-<a href="window aircon 3.html">
-  <img src="winodw aircon 3.webp" width="200" height="178" />
-</a>
-<a href="window aircon 4.html">
-  <img src="window aircon 4.webp" width="200" height="178" />
-</a>
-<a href="window aircon 5.html">
-  <img src="window aircon 5.webp" width="200" height="178" />
-</a>
-<a href="window aircon 6.html">
-  <img src="winodw aircon 6.webp" width="200" height="178" />
-</a>
 
-<br><br><br><br>
-<footer>Thank you for trusting L-Aircon</footer>
+  <h3>SPLIT TYPE</h3>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_1.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_2.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_3.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_4.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_5.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='aircon_6.webp') }}" width="200"></a>
 
+  <h3>STAND TYPE</h3>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_1.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_2.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_3.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_4.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_5.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='stand_aircon_6.webp') }}" width="200"></a>
+
+  <h3>WINDOW TYPE</h3>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_1.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_2.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_3.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_4.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_5.webp') }}" width="200"></a>
+  <a href="#"><img src="{{ url_for('static', filename='window_aircon_6.webp') }}" width="200"></a>
+
+  <footer>Thank you for trusting L-AIRCON</footer>
 </body>
+</html>

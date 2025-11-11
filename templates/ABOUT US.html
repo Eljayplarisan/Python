@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-
-<html>
-    <head>
-        <title>L-AIRCON</title>
-    </head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>L-AIRCON | About Us</title>
     <style>
         body {
             background-color: black;
-            background-image: url('background 1.jpg');
+            background-image: url('{{ url_for("static", filename="background 1.jpg") }}');
             background-repeat: no-repeat;
             background-position: center center;
             background-size: cover;
@@ -50,8 +49,15 @@
             font-size: 18px;
             line-height: 1.5;
         }
+
+        footer {
+            margin-top: 100px;
+            color: #ccc;
+            font-size: 16px;
+        }
     </style>
 </head>
+
 <body>
     <h1>L-AIRCON</h1>
 
@@ -60,26 +66,23 @@
             <div class="section">
                 <h2>MISSION</h2>
                 <p>
-                    L-AIRCON helps home owner to find aircon for their houses and  
-                    by providing high-quality and affordable aircon. 
-                    We ensure convenience by offering both online and in-store shopping along 
-                    with excellent customer service. L-AIRCON makes home owners easier
-                    and faster for everyone home through reliable products 
-                    and a hassle-free buying experience.
+                    L-AIRCON helps homeowners find air conditioners for their houses by providing high-quality 
+                    and affordable units. We ensure convenience by offering both online and in-store shopping 
+                    along with excellent customer service. L-AIRCON makes choosing and buying easier and faster 
+                    through reliable products and a hassle-free experience.
                 </p>
             </div>
             <div class="section">
                 <h2>VISION</h2>
                 <p>
-                    To build a community for home owners where ever home onwers can easily find the best aircon
-                     they need. L-AIRCON provides a convenient shop, both online and in-store, 
-                    to help home onwers to a best aircon foe their houses and make easier and faster for them.
+                    To build a community where every homeowner can easily find the best air conditioner they need. 
+                    L-AIRCON provides a convenient shop—both online and in-store—to help homeowners find the 
+                    perfect air conditioner for their homes, making life easier and more comfortable.
                 </p>
             </div>
         </div>
     </div>
-<br><br><br><br><br><br><br><br><br>
-<footer>Thank you for trusting L-Aircon</footer>
 
+    <footer>Thank you for trusting L-Aircon</footer>
 </body>
 </html>

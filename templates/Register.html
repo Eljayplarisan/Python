@@ -1,69 +1,117 @@
-<html>
-    <title>L-AIRCON</title>
-</head>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <title>L-AIRCON | Register</title>
     <style>
         body {
-    
-          background-color: rgba(104, 140, 187, 0.822);
-          background-image: url(background\ 1.jpg);
-          background-repeat: no-repeat;
-          background-position: center center;
-          background-size: cover;
-          height: 100vh;
-          width: 100vw;
-          color: white;
-          font-family: Arial, sans-serif;
-          text-align: center;
-          align-items: center;
-          justify-content: flex-end;
-          margin: 0;
-    
+            background-color: rgba(104, 140, 187, 0.822);
+            background-image: url('{{ url_for("static", filename="background 1.jpg") }}');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            height: 100vh;
+            width: 100vw;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-      </style>
+
+        .register-box {
+            background: rgb(249, 249, 249);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+            width: 300px;
+            text-align: center;
+        }
+
+        img {
+            width: 70px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        h2, h3 {
+            color: black;
+            margin: 5px 0;
+        }
+
+        label {
+            display: block;
+            color: black;
+            text-align: left;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: none;
+            background-color: #d4d1d1;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+
+        p {
+            font-size: 14px;
+            color: black;
+            margin-top: 15px;
+        }
+
+        a {
+            text-decoration: none;
+            color: darkblue;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
-<body style="background-image: url('bgcolor.png'); background-size: 100%; background-repeat: no-repeat; background-position: center; font-family: Arial, sans-serif;">
+<body>
+    <div class="register-box">
+        <img src="{{ url_for('static', filename='L-AIRCON LOGO.jpg') }}" alt="L-AIRCON Logo">
+        <h2>L-AIRCON</h2>
+        <h3>Register</h3>
 
-<br><br><br><br><br>
+        <form action="{{ url_for('register_user') }}" method="POST">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
 
-<center>
-   
-    <div style="background: rgb(249, 249, 249); padding: 25px; border-radius: 10px; box-shadow: 5px 5px 10px rgba(0,0,0,0.5); width: 300px;">
-        <div style="text-align: center;">
-            <img src="L-AIRCON LOGO.jpg" alt="AIRCON LOGO.jpg" style="width: 50px;">
-            <h2 style="color: black;">L-AIRCON   </h2>
-        </div>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
 
-        <h3 style="text-align: center; color: black;">Register</h3>
+            <label for="confirm">Confirm Password</label>
+            <input type="password" id="confirm" name="confirm" required>
 
-        <form>
-            <label for="username" style="color: black;">Username</label>
-            <input type="text" id="username" name="username" required 
-                   style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none; background-color: #d4d1d1;"><br><br>
-
-            <label for="password" style="color: black;">Password</label>
-            <input type="password" id="password" name="password" required 
-                   style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none; background-color: #d4d1d1;"><br><br>
-                   <label for="password" style="color: black;">Confirm Password</label>
-                   <input type="password" id="password" name="password" required 
-                          style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none; background-color: #d4d1d1;"><br><br>
-                   <a href="landingpage.html" style="text-decoration: none;">
-                   <button type="button" 
-                           style="width: 100%; padding: 10px; background: black; color: rgb(255, 253, 253); border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
-                       <a href="HOME.html" style="color: #d4d1d1;">Register</a>
-                   </button>
-               </a>
+            <button type="submit">Register</button>
         </form>
 
-        <p style="font-size: 14px; text-align: center; color: black; margin-top: 15px;">
-            Already have an account? <a href="LOGIN.html" style="color: darkblue;">Login</a><br>
-            <a href="#" style="color: darkblue;">Forgot password?</a>
+        <p>
+            Already have an account? <a href="{{ url_for('login') }}">Login</a><br>
+            <a href="#">Forgot password?</a>
         </p>
     </div>
-</center>
-
 </body>
-</html>
-
-
 </html>

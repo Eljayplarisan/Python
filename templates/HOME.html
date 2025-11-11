@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <title>L-AIRCON | Home</title>
     <style>   
     body {
         background-color: black;
-        background-image: url('background 1.jpg');
+        background-image: url("{{ url_for('static', filename='background_1.jpg') }}");
         background-repeat: no-repeat;
         background-position: center center;
         background-size: cover;
@@ -72,12 +74,13 @@
 
 <body>
     <h1>L-AIRCON</h1>
-    <nav> 
-        <a href="{{ url_for('home') }}">HOME</a>
-        <a href="{{ url_for('about') }}">ABOUT US</a>
-        <a href="{{ url_for('product') }}">PRODUCT</a>
-        <a href="{{ url_for('login') }}">LOGIN</a>
-    </nav>
+    <nav>
+        <a href="{{ url_for('homepage') }}">HOME</a>
+        <a href="{{ url_for('about_page') }}">ABOUT US</a>
+        <a href="{{ url_for('product_page') }}">PRODUCT</a>
+        <a href="{{ url_for('login_page') }}">LOGIN</a>
+   </nav>
+
 
     <div class="content">
         <h2>L-AIRCON</h2>
